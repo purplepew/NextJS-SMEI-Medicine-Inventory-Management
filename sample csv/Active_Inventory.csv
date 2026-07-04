@@ -1,0 +1,216 @@
+Record ID,Item Name,Category,Station Location,On-Hand Stock,Unit of Measure,Low Stock Threshold,Earliest Expiry Date
+DIGITAL_-CBB6056,Digital BP Monitor,First Aid Apparatus,CBB 6056,2,Unit,1,N/A
+DIGITAL_-MGF138,Digital BP Monitor,First Aid Apparatus,MGF 138,2,Unit,1,N/A
+DIGITAL_-RER699,Digital BP Monitor,First Aid Apparatus,RER 699,2,Unit,1,N/A
+DIGITAL_-WQC241,Digital BP Monitor,First Aid Apparatus,WQC 241,2,Unit,1,N/A
+DIGITAL_-WSB853,Digital BP Monitor,First Aid Apparatus,WSB 853,2,Unit,1,N/A
+INFRARED-CBB6056,Infrared Thermometer,First Aid Apparatus,CBB 6056,4,Unit,1,N/A
+INFRARED-MGF138,Infrared Thermometer,First Aid Apparatus,MGF 138,4,Unit,1,N/A
+INFRARED-RER699,Infrared Thermometer,First Aid Apparatus,RER 699,4,Unit,1,N/A
+INFRARED-WQC241,Infrared Thermometer,First Aid Apparatus,WQC 241,4,Unit,1,N/A
+INFRARED-WSB853,Infrared Thermometer,First Aid Apparatus,WSB 853,4,Unit,1,N/A
+BANDAGE_-CBB6056,Bandage Scissors,First Aid Apparatus,CBB 6056,6,Pack/Box,1,N/A
+BANDAGE_-MGF138,Bandage Scissors,First Aid Apparatus,MGF 138,6,Pack/Box,1,N/A
+BANDAGE_-RER699,Bandage Scissors,First Aid Apparatus,RER 699,6,Pack/Box,1,N/A
+BANDAGE_-WQC241,Bandage Scissors,First Aid Apparatus,WQC 241,6,Pack/Box,1,N/A
+BANDAGE_-WSB853,Bandage Scissors,First Aid Apparatus,WSB 853,6,Pack/Box,1,N/A
+MEDICAL_-CBB6056,Medical Tweezers,First Aid Apparatus,CBB 6056,6,Unit,1,N/A
+MEDICAL_-MGF138,Medical Tweezers,First Aid Apparatus,MGF 138,6,Unit,1,N/A
+MEDICAL_-RER699,Medical Tweezers,First Aid Apparatus,RER 699,6,Unit,1,N/A
+MEDICAL_-WQC241,Medical Tweezers,First Aid Apparatus,WQC 241,6,Unit,1,N/A
+MEDICAL_-WSB853,Medical Tweezers,First Aid Apparatus,WSB 853,6,Unit,1,N/A
+DIAGNOST-CBB6056,Diagnostic Penlight,First Aid Apparatus,CBB 6056,5,Unit,1,N/A
+DIAGNOST-MGF138,Diagnostic Penlight,First Aid Apparatus,MGF 138,5,Unit,1,N/A
+DIAGNOST-RER699,Diagnostic Penlight,First Aid Apparatus,RER 699,5,Unit,1,N/A
+DIAGNOST-WQC241,Diagnostic Penlight,First Aid Apparatus,WQC 241,5,Unit,1,N/A
+DIAGNOST-WSB853,Diagnostic Penlight,First Aid Apparatus,WSB 853,5,Unit,1,N/A
+SAM_SPLI-CBB6056,SAM Splint,First Aid Apparatus,CBB 6056,2,Unit,1,N/A
+SAM_SPLI-MGF138,SAM Splint,First Aid Apparatus,MGF 138,2,Unit,1,N/A
+SAM_SPLI-RER699,SAM Splint,First Aid Apparatus,RER 699,2,Unit,1,N/A
+SAM_SPLI-WQC241,SAM Splint,First Aid Apparatus,WQC 241,2,Unit,1,N/A
+SAM_SPLI-WSB853,SAM Splint,First Aid Apparatus,WSB 853,2,Unit,1,N/A
+ISOPROPY-CBB6056,Isopropyl Alcohol 70%,First Aid Kits,CBB 6056,12,Bottle,2,2027-10-11
+ISOPROPY-MGF138,Isopropyl Alcohol 70%,First Aid Kits,MGF 138,12,Bottle,2,2029-02-15
+ISOPROPY-RER699,Isopropyl Alcohol 70%,First Aid Kits,RER 699,12,Bottle,2,2028-12-14
+ISOPROPY-WQC241,Isopropyl Alcohol 70%,First Aid Kits,WQC 241,12,Bottle,2,2027-12-14
+ISOPROPY-WSB853,Isopropyl Alcohol 70%,First Aid Kits,WSB 853,12,Bottle,2,2027-06-08
+BETADINE-CBB6056,Betadine Antiseptic,First Aid Kits,CBB 6056,11,Bottle,1,2029-02-19
+BETADINE-MGF138,Betadine Antiseptic,First Aid Kits,MGF 138,8,Bottle,1,2027-04-14
+BETADINE-RER699,Betadine Antiseptic,First Aid Kits,RER 699,8,Bottle,1,2028-01-24
+BETADINE-WQC241,Betadine Antiseptic,First Aid Kits,WQC 241,8,Bottle,1,2028-01-02
+BETADINE-WSB853,Betadine Antiseptic,First Aid Kits,WSB 853,8,Bottle,1,2028-09-09
+ADHESIVE-CBB6056,Adhesive Bandages,First Aid Kits,CBB 6056,18,Pack/Box,2,2029-04-05
+ADHESIVE-MGF138,Adhesive Bandages,First Aid Kits,MGF 138,18,Pack/Box,2,2029-01-16
+ADHESIVE-RER699,Adhesive Bandages,First Aid Kits,RER 699,18,Pack/Box,2,2028-07-02
+ADHESIVE-WQC241,Adhesive Bandages,First Aid Kits,WQC 241,18,Pack/Box,2,2028-01-22
+ADHESIVE-WSB853,Adhesive Bandages,First Aid Kits,WSB 853,18,Pack/Box,2,2028-07-18
+STERILE_-CBB6056,Sterile Gauze Pads 4x4,First Aid Kits,CBB 6056,12,Pack/Box,1,2029-04-28
+STERILE_-MGF138,Sterile Gauze Pads 4x4,First Aid Kits,MGF 138,12,Pack/Box,1,2028-09-24
+STERILE_-RER699,Sterile Gauze Pads 4x4,First Aid Kits,RER 699,12,Pack/Box,1,2028-08-13
+STERILE_-WQC241,Sterile Gauze Pads 4x4,First Aid Kits,WQC 241,12,Pack/Box,1,2028-12-21
+STERILE_-WSB853,Sterile Gauze Pads 4x4,First Aid Kits,WSB 853,12,Pack/Box,1,2027-02-15
+STERILE_-CBB6056,Sterile Gauze Pads 2x2,First Aid Kits,CBB 6056,12,Pack/Box,1,2027-08-21
+STERILE_-MGF138,Sterile Gauze Pads 2x2,First Aid Kits,MGF 138,12,Pack/Box,1,2027-03-22
+STERILE_-RER699,Sterile Gauze Pads 2x2,First Aid Kits,RER 699,12,Pack/Box,1,2029-06-05
+STERILE_-WQC241,Sterile Gauze Pads 2x2,First Aid Kits,WQC 241,12,Pack/Box,1,2028-01-24
+STERILE_-WSB853,Sterile Gauze Pads 2x2,First Aid Kits,WSB 853,12,Pack/Box,1,2028-04-08
+ELASTIC_-CBB6056,"Elastic Bandage 3""",First Aid Kits,CBB 6056,12,Pack/Box,1,2029-05-03
+ELASTIC_-MGF138,"Elastic Bandage 3""",First Aid Kits,MGF 138,12,Pack/Box,1,2027-06-15
+ELASTIC_-RER699,"Elastic Bandage 3""",First Aid Kits,RER 699,12,Pack/Box,1,2027-12-29
+ELASTIC_-WQC241,"Elastic Bandage 3""",First Aid Kits,WQC 241,12,Pack/Box,1,2028-11-16
+ELASTIC_-WSB853,"Elastic Bandage 3""",First Aid Kits,WSB 853,12,Pack/Box,1,2028-12-18
+ELASTIC_-CBB6056,"Elastic Bandage 2""",First Aid Kits,CBB 6056,12,Pack/Box,1,2028-10-24
+ELASTIC_-MGF138,"Elastic Bandage 2""",First Aid Kits,MGF 138,12,Pack/Box,1,2028-09-14
+ELASTIC_-RER699,"Elastic Bandage 2""",First Aid Kits,RER 699,12,Pack/Box,1,2027-06-24
+ELASTIC_-WQC241,"Elastic Bandage 2""",First Aid Kits,WQC 241,12,Pack/Box,1,2029-01-15
+ELASTIC_-WSB853,"Elastic Bandage 2""",First Aid Kits,WSB 853,12,Pack/Box,1,2027-06-16
+MICROPOR-CBB6056,Micropore Paper Tape,First Aid Kits,CBB 6056,14,Pack/Box,2,2028-01-23
+MICROPOR-MGF138,Micropore Paper Tape,First Aid Kits,MGF 138,14,Pack/Box,2,2028-10-16
+MICROPOR-RER699,Micropore Paper Tape,First Aid Kits,RER 699,14,Pack/Box,2,2028-07-23
+MICROPOR-WQC241,Micropore Paper Tape,First Aid Kits,WQC 241,14,Pack/Box,2,2028-12-01
+MICROPOR-WSB853,Micropore Paper Tape,First Aid Kits,WSB 853,14,Pack/Box,2,2029-05-12
+ABSORBEN-CBB6056,Absorbent Cotton Balls,First Aid Kits,CBB 6056,10,Pack/Box,1,2027-08-22
+ABSORBEN-MGF138,Absorbent Cotton Balls,First Aid Kits,MGF 138,10,Pack/Box,1,2029-04-03
+ABSORBEN-RER699,Absorbent Cotton Balls,First Aid Kits,RER 699,10,Pack/Box,1,2028-02-14
+ABSORBEN-WQC241,Absorbent Cotton Balls,First Aid Kits,WQC 241,10,Pack/Box,1,2027-03-08
+ABSORBEN-WSB853,Absorbent Cotton Balls,First Aid Kits,WSB 853,10,Pack/Box,1,2028-08-02
+COTTON_S-CBB6056,Cotton Swabs / Buds,First Aid Kits,CBB 6056,10,Pack/Box,1,2027-08-05
+COTTON_S-MGF138,Cotton Swabs / Buds,First Aid Kits,MGF 138,10,Pack/Box,1,2028-05-25
+COTTON_S-RER699,Cotton Swabs / Buds,First Aid Kits,RER 699,10,Pack/Box,1,2029-06-23
+COTTON_S-WQC241,Cotton Swabs / Buds,First Aid Kits,WQC 241,10,Pack/Box,1,2028-04-13
+COTTON_S-WSB853,Cotton Swabs / Buds,First Aid Kits,WSB 853,10,Pack/Box,1,2027-09-28
+BURN_OIN-CBB6056,Burn Ointment,First Aid Kits,CBB 6056,8,Tube,1,2027-09-09
+BURN_OIN-MGF138,Burn Ointment,First Aid Kits,MGF 138,7,Tube,1,2028-07-04
+BURN_OIN-RER699,Burn Ointment,First Aid Kits,RER 699,7,Tube,1,2029-02-02
+BURN_OIN-WQC241,Burn Ointment,First Aid Kits,WQC 241,7,Tube,1,2028-03-13
+BURN_OIN-WSB853,Burn Ointment,First Aid Kits,WSB 853,7,Tube,1,2028-02-12
+AMMONIA_-CBB6056,Ammonia Inhalants,First Aid Kits,CBB 6056,6,Unit,1,2027-08-12
+AMMONIA_-MGF138,Ammonia Inhalants,First Aid Kits,MGF 138,6,Unit,1,2028-06-04
+AMMONIA_-RER699,Ammonia Inhalants,First Aid Kits,RER 699,6,Unit,1,2027-04-03
+AMMONIA_-WQC241,Ammonia Inhalants,First Aid Kits,WQC 241,6,Unit,1,2029-05-30
+AMMONIA_-WSB853,Ammonia Inhalants,First Aid Kits,WSB 853,6,Unit,1,2027-06-05
+HYDROGEN-CBB6056,Hydrogen Peroxide,First Aid Kits,CBB 6056,7,Bottle,1,2027-06-12
+HYDROGEN-MGF138,Hydrogen Peroxide,First Aid Kits,MGF 138,7,Bottle,1,2028-03-07
+HYDROGEN-RER699,Hydrogen Peroxide,First Aid Kits,RER 699,7,Bottle,1,2027-03-06
+HYDROGEN-WQC241,Hydrogen Peroxide,First Aid Kits,WQC 241,7,Bottle,1,2028-01-25
+HYDROGEN-WSB853,Hydrogen Peroxide,First Aid Kits,WSB 853,7,Bottle,1,2028-04-23
+INSTANT_-CBB6056,Instant Cold Pack,First Aid Kits,CBB 6056,14,Unit,2,2027-09-14
+INSTANT_-MGF138,Instant Cold Pack,First Aid Kits,MGF 138,14,Unit,2,2029-05-30
+INSTANT_-RER699,Instant Cold Pack,First Aid Kits,RER 699,14,Unit,2,2028-11-26
+INSTANT_-WQC241,Instant Cold Pack,First Aid Kits,WQC 241,14,Unit,2,2028-11-28
+INSTANT_-WSB853,Instant Cold Pack,First Aid Kits,WSB 853,14,Unit,2,2029-02-06
+TRIANGUL-CBB6056,Triangular Bandage,First Aid Kits,CBB 6056,10,Pack/Box,1,2029-02-25
+TRIANGUL-MGF138,Triangular Bandage,First Aid Kits,MGF 138,10,Pack/Box,1,2027-12-14
+TRIANGUL-RER699,Triangular Bandage,First Aid Kits,RER 699,10,Pack/Box,1,2027-10-27
+TRIANGUL-WQC241,Triangular Bandage,First Aid Kits,WQC 241,10,Pack/Box,1,2027-06-10
+TRIANGUL-WSB853,Triangular Bandage,First Aid Kits,WSB 853,10,Pack/Box,1,2027-01-03
+STERILE_-CBB6056,Sterile Eye Pads,First Aid Kits,CBB 6056,7,Unit,1,2028-05-26
+STERILE_-MGF138,Sterile Eye Pads,First Aid Kits,MGF 138,7,Unit,1,2028-06-02
+STERILE_-RER699,Sterile Eye Pads,First Aid Kits,RER 699,7,Unit,1,2029-06-09
+STERILE_-WQC241,Sterile Eye Pads,First Aid Kits,WQC 241,7,Unit,1,2027-11-01
+STERILE_-WSB853,Sterile Eye Pads,First Aid Kits,WSB 853,7,Unit,1,2028-06-02
+EMERGENC-CBB6056,Emergency Eye Wash,First Aid Kits,CBB 6056,6,Bottle,1,2027-07-22
+EMERGENC-MGF138,Emergency Eye Wash,First Aid Kits,MGF 138,6,Bottle,1,2028-01-17
+EMERGENC-RER699,Emergency Eye Wash,First Aid Kits,RER 699,6,Bottle,1,2028-07-05
+EMERGENC-WQC241,Emergency Eye Wash,First Aid Kits,WQC 241,6,Bottle,1,2026-12-31
+EMERGENC-WSB853,Emergency Eye Wash,First Aid Kits,WSB 853,6,Bottle,1,2027-11-27
+NITRILE_-CBB6056,Nitrile Gloves,First Aid Kits,CBB 6056,12,Unit,1,2027-01-19
+NITRILE_-MGF138,Nitrile Gloves,First Aid Kits,MGF 138,12,Unit,1,2028-01-06
+NITRILE_-RER699,Nitrile Gloves,First Aid Kits,RER 699,12,Unit,1,2027-09-02
+NITRILE_-WQC241,Nitrile Gloves,First Aid Kits,WQC 241,12,Unit,1,2027-09-03
+NITRILE_-WSB853,Nitrile Gloves,First Aid Kits,WSB 853,12,Unit,1,2027-03-21
+ANTISEPT-CBB6056,Antiseptic Wipes,First Aid Kits,CBB 6056,12,Pack/Box,1,2029-01-18
+ANTISEPT-MGF138,Antiseptic Wipes,First Aid Kits,MGF 138,12,Pack/Box,1,2029-04-14
+ANTISEPT-RER699,Antiseptic Wipes,First Aid Kits,RER 699,12,Pack/Box,1,2029-02-16
+ANTISEPT-WQC241,Antiseptic Wipes,First Aid Kits,WQC 241,12,Pack/Box,1,2029-02-22
+ANTISEPT-WSB853,Antiseptic Wipes,First Aid Kits,WSB 853,12,Pack/Box,1,2027-05-11
+SAFETY_P-CBB6056,Safety Pins,First Aid Kits,CBB 6056,5,Unit,1,2028-04-30
+SAFETY_P-MGF138,Safety Pins,First Aid Kits,MGF 138,5,Unit,1,2027-06-18
+SAFETY_P-RER699,Safety Pins,First Aid Kits,RER 699,5,Unit,1,2028-06-23
+SAFETY_P-WQC241,Safety Pins,First Aid Kits,WQC 241,5,Unit,1,2028-03-08
+SAFETY_P-WSB853,Safety Pins,First Aid Kits,WSB 853,5,Unit,1,2028-07-05
+CPR_FACE-CBB6056,CPR Face Shield,First Aid Kits,CBB 6056,7,Unit,1,2027-07-24
+CPR_FACE-MGF138,CPR Face Shield,First Aid Kits,MGF 138,7,Unit,1,2028-02-12
+CPR_FACE-RER699,CPR Face Shield,First Aid Kits,RER 699,7,Unit,1,2028-10-26
+CPR_FACE-WQC241,CPR Face Shield,First Aid Kits,WQC 241,7,Unit,1,2028-03-23
+CPR_FACE-WSB853,CPR Face Shield,First Aid Kits,WSB 853,7,Unit,1,2028-04-06
+HYDROCOR-CBB6056,Hydrocortisone 1% Cream,First Aid Kits,CBB 6056,6,Tube,1,2027-09-10
+HYDROCOR-MGF138,Hydrocortisone 1% Cream,First Aid Kits,MGF 138,6,Tube,1,2027-03-06
+HYDROCOR-RER699,Hydrocortisone 1% Cream,First Aid Kits,RER 699,6,Tube,1,2027-01-21
+HYDROCOR-WQC241,Hydrocortisone 1% Cream,First Aid Kits,WQC 241,6,Tube,1,2028-07-20
+HYDROCOR-WSB853,Hydrocortisone 1% Cream,First Aid Kits,WSB 853,6,Tube,1,2028-08-24
+CALAMINE-CBB6056,Calamine Lotion,First Aid Kits,CBB 6056,5,Bottle,1,2027-01-07
+CALAMINE-MGF138,Calamine Lotion,First Aid Kits,MGF 138,5,Bottle,1,2028-12-24
+CALAMINE-RER699,Calamine Lotion,First Aid Kits,RER 699,5,Bottle,1,2027-03-01
+CALAMINE-WQC241,Calamine Lotion,First Aid Kits,WQC 241,5,Bottle,1,2027-03-10
+CALAMINE-WSB853,Calamine Lotion,First Aid Kits,WSB 853,5,Bottle,1,2029-05-29
+PETROLEU-CBB6056,Petroleum Jelly,First Aid Kits,CBB 6056,6,Tube,1,2027-03-13
+PETROLEU-MGF138,Petroleum Jelly,First Aid Kits,MGF 138,6,Tube,1,2027-08-31
+PETROLEU-RER699,Petroleum Jelly,First Aid Kits,RER 699,6,Tube,1,2028-11-15
+PETROLEU-WQC241,Petroleum Jelly,First Aid Kits,WQC 241,6,Tube,1,2027-08-07
+PETROLEU-WSB853,Petroleum Jelly,First Aid Kits,WSB 853,6,Tube,1,2027-05-15
+CONFORMI-CBB6056,Conforming Gauze Roll,First Aid Kits,CBB 6056,14,Pack/Box,2,2028-08-12
+CONFORMI-MGF138,Conforming Gauze Roll,First Aid Kits,MGF 138,14,Pack/Box,2,2027-09-05
+CONFORMI-RER699,Conforming Gauze Roll,First Aid Kits,RER 699,14,Pack/Box,2,2029-04-05
+CONFORMI-WQC241,Conforming Gauze Roll,First Aid Kits,WQC 241,14,Pack/Box,2,2027-07-13
+CONFORMI-WSB853,Conforming Gauze Roll,First Aid Kits,WSB 853,14,Pack/Box,2,2027-04-09
+HAND_SAN-CBB6056,Hand Sanitizer Gel,First Aid Kits,CBB 6056,10,Bottle,1,2028-03-16
+HAND_SAN-MGF138,Hand Sanitizer Gel,First Aid Kits,MGF 138,10,Bottle,1,2028-03-08
+HAND_SAN-RER699,Hand Sanitizer Gel,First Aid Kits,RER 699,10,Bottle,1,2028-04-22
+HAND_SAN-WQC241,Hand Sanitizer Gel,First Aid Kits,WQC 241,10,Bottle,1,2028-11-19
+HAND_SAN-WSB853,Hand Sanitizer Gel,First Aid Kits,WSB 853,10,Bottle,1,2028-10-22
+ALAXAN_F-CBB6056,Alaxan FR,Medicines,CBB 6056,245,Tablet/Capsule,33,2027-03-03
+ALAXAN_F-MGF138,Alaxan FR,Medicines,MGF 138,243,Tablet/Capsule,33,2029-01-14
+ALAXAN_F-RER699,Alaxan FR,Medicines,RER 699,243,Tablet/Capsule,33,2029-03-29
+ALAXAN_F-WQC241,Alaxan FR,Medicines,WQC 241,243,Tablet/Capsule,33,2027-09-11
+ALAXAN_F-WSB853,Alaxan FR,Medicines,WSB 853,243,Tablet/Capsule,33,2027-07-13
+BIOGESIC-CBB6056,Biogesic,Medicines,CBB 6056,315,Tablet/Capsule,50,2028-04-03
+BIOGESIC-MGF138,Biogesic,Medicines,MGF 138,311,Tablet/Capsule,50,2028-03-07
+BIOGESIC-RER699,Biogesic,Medicines,RER 699,311,Tablet/Capsule,50,2027-10-12
+BIOGESIC-WQC241,Biogesic,Medicines,WQC 241,311,Tablet/Capsule,50,2027-09-12
+BIOGESIC-WSB853,Biogesic,Medicines,WSB 853,311,Tablet/Capsule,50,2028-03-28
+BONAMINE-CBB6056,Bonamine,Medicines,CBB 6056,115,Tablet/Capsule,16,2027-04-10
+BONAMINE-MGF138,Bonamine,Medicines,MGF 138,115,Tablet/Capsule,16,2028-10-28
+BONAMINE-RER699,Bonamine,Medicines,RER 699,115,Tablet/Capsule,16,2029-05-05
+BONAMINE-WQC241,Bonamine,Medicines,WQC 241,115,Tablet/Capsule,16,2027-04-05
+BONAMINE-WSB853,Bonamine,Medicines,WSB 853,115,Tablet/Capsule,16,2027-06-19
+BUSCOPAN-CBB6056,Buscopan,Medicines,CBB 6056,180,Tablet/Capsule,25,2028-05-11
+BUSCOPAN-MGF138,Buscopan,Medicines,MGF 138,180,Tablet/Capsule,25,2027-08-06
+BUSCOPAN-RER699,Buscopan,Medicines,RER 699,180,Tablet/Capsule,25,2027-03-01
+BUSCOPAN-WQC241,Buscopan,Medicines,WQC 241,180,Tablet/Capsule,25,2028-01-23
+BUSCOPAN-WSB853,Buscopan,Medicines,WSB 853,180,Tablet/Capsule,25,2028-02-03
+CATAPRES-CBB6056,Catapres 75mcg,Medicines,CBB 6056,58,Tablet/Capsule,8,2029-03-12
+CATAPRES-MGF138,Catapres 75mcg,Medicines,MGF 138,58,Tablet/Capsule,8,2027-10-19
+CATAPRES-RER699,Catapres 75mcg,Medicines,RER 699,58,Tablet/Capsule,8,2028-12-13
+CATAPRES-WQC241,Catapres 75mcg,Medicines,WQC 241,58,Tablet/Capsule,8,2028-11-07
+CATAPRES-WSB853,Catapres 75mcg,Medicines,WSB 853,58,Tablet/Capsule,8,2027-06-07
+CETIRIZI-CBB6056,Cetirizine 10mg,Medicines,CBB 6056,180,Tablet/Capsule,25,2027-10-30
+CETIRIZI-MGF138,Cetirizine 10mg,Medicines,MGF 138,180,Tablet/Capsule,25,2027-02-28
+CETIRIZI-RER699,Cetirizine 10mg,Medicines,RER 699,180,Tablet/Capsule,25,2029-01-22
+CETIRIZI-WQC241,Cetirizine 10mg,Medicines,WQC 241,180,Tablet/Capsule,25,2027-03-03
+CETIRIZI-WSB853,Cetirizine 10mg,Medicines,WSB 853,180,Tablet/Capsule,25,2027-02-27
+DIATABS_-CBB6056,Diatabs 2mg,Medicines,CBB 6056,240,Tablet/Capsule,33,2028-08-20
+DIATABS_-MGF138,Diatabs 2mg,Medicines,MGF 138,240,Tablet/Capsule,33,2028-05-28
+DIATABS_-RER699,Diatabs 2mg,Medicines,RER 699,240,Tablet/Capsule,33,2027-06-10
+DIATABS_-WQC241,Diatabs 2mg,Medicines,WQC 241,240,Tablet/Capsule,33,2028-06-03
+DIATABS_-WSB853,Diatabs 2mg,Medicines,WSB 853,240,Tablet/Capsule,33,2029-05-20
+KREMIL-S-CBB6056,Kremil-S,Medicines,CBB 6056,300,Tablet/Capsule,41,2027-03-11
+KREMIL-S-MGF138,Kremil-S,Medicines,MGF 138,300,Tablet/Capsule,41,2027-03-10
+KREMIL-S-RER699,Kremil-S,Medicines,RER 699,300,Tablet/Capsule,41,2029-05-31
+KREMIL-S-WQC241,Kremil-S,Medicines,WQC 241,300,Tablet/Capsule,41,2028-02-17
+KREMIL-S-WSB853,Kremil-S,Medicines,WSB 853,300,Tablet/Capsule,41,2029-06-29
+MEFENAMI-CBB6056,Mefenamic Acid 500mg,Medicines,CBB 6056,240,Tablet/Capsule,33,2027-09-09
+MEFENAMI-MGF138,Mefenamic Acid 500mg,Medicines,MGF 138,240,Tablet/Capsule,33,2028-08-30
+MEFENAMI-RER699,Mefenamic Acid 500mg,Medicines,RER 699,240,Tablet/Capsule,33,2028-09-25
+MEFENAMI-WQC241,Mefenamic Acid 500mg,Medicines,WQC 241,240,Tablet/Capsule,33,2028-03-04
+MEFENAMI-WSB853,Mefenamic Acid 500mg,Medicines,WSB 853,240,Tablet/Capsule,33,2028-08-19
+NEOZEP_F-CBB6056,Neozep Forte,Medicines,CBB 6056,260,Tablet/Capsule,41,2028-06-18
+NEOZEP_F-MGF138,Neozep Forte,Medicines,MGF 138,256,Tablet/Capsule,41,2027-09-24
+NEOZEP_F-RER699,Neozep Forte,Medicines,RER 699,256,Tablet/Capsule,41,2028-11-15
+NEOZEP_F-WQC241,Neozep Forte,Medicines,WQC 241,256,Tablet/Capsule,41,2027-09-01
+NEOZEP_F-WSB853,Neozep Forte,Medicines,WSB 853,256,Tablet/Capsule,41,2028-02-09
+TUSERAN_-CBB6056,Tuseran Forte,Medicines,CBB 6056,180,Tablet/Capsule,25,2028-11-17
+TUSERAN_-MGF138,Tuseran Forte,Medicines,MGF 138,180,Tablet/Capsule,25,2027-11-03
+TUSERAN_-RER699,Tuseran Forte,Medicines,RER 699,180,Tablet/Capsule,25,2027-11-19
+TUSERAN_-WQC241,Tuseran Forte,Medicines,WQC 241,180,Tablet/Capsule,25,2027-01-09
+TUSERAN_-WSB853,Tuseran Forte,Medicines,WSB 853,180,Tablet/Capsule,25,2028-09-27
